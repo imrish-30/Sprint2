@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-CallTaxiService_Test_Suite" class="navigator-link">
+              <span class="suite-name border-failed">CallTaxiService Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>C:\Users\ADITYA\Downloads\sprint2\CabAutomationFramework\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-CallTaxiService_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">15 methods, 3 failed,   12 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-CallTaxiService_Test_Suite" class="hide-methods failed suite-CallTaxiService_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-CallTaxiService_Test_Suite -->
+                      <a href="#" panel-name="suite-CallTaxiService_Test_Suite" class="show-methods failed suite-CallTaxiService_Test_Suite"> (show)</a> <!-- show-methods failed suite-CallTaxiService_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-CallTaxiService_Test_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Submit form when Email is missing&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Submit form when Email is missing", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Submit form when Phone is missing&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Submit form when Phone is missing", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Submit form when Name is missing&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Submit form when Name is missing", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-CallTaxiService_Test_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-CallTaxiService_Test_Suite" class="hide-methods passed suite-CallTaxiService_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-CallTaxiService_Test_Suite -->
+                      <a href="#" panel-name="suite-CallTaxiService_Test_Suite" class="show-methods passed suite-CallTaxiService_Test_Suite"> (show)</a> <!-- show-methods passed suite-CallTaxiService_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-CallTaxiService_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Home page&quot;, &quot;Top Navigation Bar Functionality&quot;)">runScenario("Navigate to Home page", "Top Navigation Bar Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Contact page&quot;, &quot;Top Navigation Bar Functionality&quot;)">runScenario("Navigate to Contact page", "Top Navigation Bar Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify Sedan cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">runScenario("Verify Sedan cab service link and details", "Cab Services Navigation and Details Display")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Submit form with all valid data&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Submit form with all valid data", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Show error when Trip is not selected&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Show error when Trip is not selected", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Services page&quot;, &quot;Top Navigation Bar Functionality&quot;)">runScenario("Navigate to Services page", "Top Navigation Bar Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to About page&quot;, &quot;Top Navigation Bar Functionality&quot;)">runScenario("Navigate to About page", "Top Navigation Bar Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Navigate to Booking page&quot;, &quot;Top Navigation Bar Functionality&quot;)">runScenario("Navigate to Booking page", "Top Navigation Bar Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Show error when Cab type is not selected&quot;, &quot;Cab Booking Functionality&quot;)">runScenario("Show error when Cab type is not selected", "Cab Booking Functionality")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify SUV cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">runScenario("Verify SUV cab service link and details", "Cab Services Navigation and Details Display")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify Mini cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">runScenario("Verify Mini cab service link and details", "Cab Services Navigation and Details Display")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-CallTaxiService_Test_Suite" title="com.cab.cucumber.runners.TestRunner" class="method navigator-link" hash-for-method="runScenario(&quot;Verify Micro cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">runScenario("Verify Micro cab service link and details", "Cab Services Navigation and Details Display")</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-CallTaxiService_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-CallTaxiService_Test_Suite" class="panel CallTaxiService_Test_Suite">
+          <div class="suite-CallTaxiService_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.cab.cucumber.runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Submit form when Email is missing&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Submit form when Email is missing", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Submit form when Email is missing","Cab Booking Functionality")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Booking confirmation message is incorrect!
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.cab.cucumber.StepDefinitions.BookingSteps.booking_confirmation_message_should_be_displayed(BookingSteps.java:70)
+	at ✽.booking confirmation message should be displayed(file:///C:/Users/ADITYA/Downloads/sprint2/CabAutomationFramework/src/test/java/com/cab/cucumber/features/booking.feature:28)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Submit form when Phone is missing&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Submit form when Phone is missing", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Submit form when Phone is missing","Cab Booking Functionality")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Booking confirmation message is incorrect!
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.cab.cucumber.StepDefinitions.BookingSteps.booking_confirmation_message_should_be_displayed(BookingSteps.java:70)
+	at ✽.booking confirmation message should be displayed(file:///C:/Users/ADITYA/Downloads/sprint2/CabAutomationFramework/src/test/java/com/cab/cucumber/features/booking.feature:37)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Submit form when Name is missing&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Submit form when Name is missing", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Submit form when Name is missing","Cab Booking Functionality")</span>
+                  <div class="stack-trace">java.lang.AssertionError: Booking confirmation message is incorrect!
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.cab.cucumber.StepDefinitions.BookingSteps.booking_confirmation_message_should_be_displayed(BookingSteps.java:70)
+	at ✽.booking confirmation message should be displayed(file:///C:/Users/ADITYA/Downloads/sprint2/CabAutomationFramework/src/test/java/com/cab/cucumber/features/booking.feature:19)
+
+</div> <!-- stack-trace -->
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-CallTaxiService_Test_Suite-class-failed -->
+          <div class="suite-CallTaxiService_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">com.cab.cucumber.runners.TestRunner</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Home page&quot;, &quot;Top Navigation Bar Functionality&quot;)">
+                  </a> <!-- runScenario("Navigate to Home page", "Top Navigation Bar Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Home page","Top Navigation Bar Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Contact page&quot;, &quot;Top Navigation Bar Functionality&quot;)">
+                  </a> <!-- runScenario("Navigate to Contact page", "Top Navigation Bar Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Contact page","Top Navigation Bar Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify Sedan cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">
+                  </a> <!-- runScenario("Verify Sedan cab service link and details", "Cab Services Navigation and Details Display") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify Sedan cab service link and details","Cab Services Navigation and Details Display")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Submit form with all valid data&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Submit form with all valid data", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Submit form with all valid data","Cab Booking Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Show error when Trip is not selected&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Show error when Trip is not selected", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Show error when Trip is not selected","Cab Booking Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Services page&quot;, &quot;Top Navigation Bar Functionality&quot;)">
+                  </a> <!-- runScenario("Navigate to Services page", "Top Navigation Bar Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Services page","Top Navigation Bar Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to About page&quot;, &quot;Top Navigation Bar Functionality&quot;)">
+                  </a> <!-- runScenario("Navigate to About page", "Top Navigation Bar Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to About page","Top Navigation Bar Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Navigate to Booking page&quot;, &quot;Top Navigation Bar Functionality&quot;)">
+                  </a> <!-- runScenario("Navigate to Booking page", "Top Navigation Bar Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Navigate to Booking page","Top Navigation Bar Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Show error when Cab type is not selected&quot;, &quot;Cab Booking Functionality&quot;)">
+                  </a> <!-- runScenario("Show error when Cab type is not selected", "Cab Booking Functionality") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Show error when Cab type is not selected","Cab Booking Functionality")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify SUV cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">
+                  </a> <!-- runScenario("Verify SUV cab service link and details", "Cab Services Navigation and Details Display") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify SUV cab service link and details","Cab Services Navigation and Details Display")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify Mini cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">
+                  </a> <!-- runScenario("Verify Mini cab service link and details", "Cab Services Navigation and Details Display") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify Mini cab service link and details","Cab Services Navigation and Details Display")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="runScenario(&quot;Verify Micro cab service link and details&quot;, &quot;Cab Services Navigation and Details Display&quot;)">
+                  </a> <!-- runScenario("Verify Micro cab service link and details", "Cab Services Navigation and Details Display") -->
+                  <span class="method-name">runScenario</span>
+                  <span class="parameters">("Verify Micro cab service link and details","Cab Services Navigation and Details Display")</span>
+                  <em>
+(Runs Cucumber Scenarios)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-CallTaxiService_Test_Suite-class-passed -->
+        </div> <!-- panel CallTaxiService_Test_Suite -->
+        <div panel-name="test-xml-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\Users\ADITYA\Downloads\sprint2\CabAutomationFramework\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;CallTaxiService Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;BDD Feature Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;com.cab.cucumber.runners.TestRunner&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- BDD Feature Tests --&gt;
+&lt;/suite&gt; &lt;!-- CallTaxiService Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for CallTaxiService Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">BDD Feature Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for CallTaxiService Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">cucumber</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">runScenario</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for CallTaxiService Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_CallTaxiService_Test_Suite');
+function tableData_CallTaxiService_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(15);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'runScenario')
+data.setCell(0, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(0, 3, 12616);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'runScenario')
+data.setCell(1, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(1, 3, 8101);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'runScenario')
+data.setCell(2, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(2, 3, 7716);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'runScenario')
+data.setCell(3, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(3, 3, 5080);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'runScenario')
+data.setCell(4, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(4, 3, 4557);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'runScenario')
+data.setCell(5, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(5, 3, 3579);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'runScenario')
+data.setCell(6, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(6, 3, 3343);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'runScenario')
+data.setCell(7, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(7, 3, 3235);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'runScenario')
+data.setCell(8, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(8, 3, 3189);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'runScenario')
+data.setCell(9, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(9, 3, 3134);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'runScenario')
+data.setCell(10, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(10, 3, 3099);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'runScenario')
+data.setCell(11, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(11, 3, 3091);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'runScenario')
+data.setCell(12, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(12, 3, 3057);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'runScenario')
+data.setCell(13, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(13, 3, 2921);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'runScenario')
+data.setCell(14, 2, 'com.cab.cucumber.runners.TestRunner')
+data.setCell(14, 3, 2892);
+window.suiteTableData['CallTaxiService_Test_Suite']= { tableData: data, tableDiv: 'times-div-CallTaxiService_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-CallTaxiService_Test_Suite">
+              </div> <!-- times-div-CallTaxiService_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for CallTaxiService Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-CallTaxiService_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.cab.cucumber.runners.TestRunner</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">setUpClass(org.testng.TestRunner@238280df)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Submit form with all valid data", "Cab Booking Functionality")</span>
+                <span class="method-start">1017 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Submit form when Name is missing", "Cab Booking Functionality")</span>
+                <span class="method-start">9128 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Submit form when Email is missing", "Cab Booking Functionality")</span>
+                <span class="method-start">12713 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">runScenario("Submit form when Phone is missing", "Cab Booking Functionality")</span>
+                <span class="method-start">15905 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Show error when Trip is not selected", "Cab Booking Functionality")</span>
+                <span class="method-start">19148 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Show error when Cab type is not selected", "Cab Booking Functionality")</span>
+                <span class="method-start">22242 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Home page", "Top Navigation Bar Functionality")</span>
+                <span class="method-start">25167 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to About page", "Top Navigation Bar Functionality")</span>
+                <span class="method-start">37787 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Services page", "Top Navigation Bar Functionality")</span>
+                <span class="method-start">42872 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Booking page", "Top Navigation Bar Functionality")</span>
+                <span class="method-start">46215 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Navigate to Contact page", "Top Navigation Bar Functionality")</span>
+                <span class="method-start">49320 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify Mini cab service link and details", "Cab Services Navigation and Details Display")</span>
+                <span class="method-start">53882 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify Sedan cab service link and details", "Cab Services Navigation and Details Display")</span>
+                <span class="method-start">56778 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify Micro cab service link and details", "Cab Services Navigation and Details Display")</span>
+                <span class="method-start">64499 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">runScenario("Verify SUV cab service link and details", "Cab Services Navigation and Details Display")</span>
+                <span class="method-start">67635 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">tearDownClass</span>
+                <span class="method-start">70702 ms</span>
+              </div> <!-- configuration-class after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
